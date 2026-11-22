@@ -1,0 +1,16 @@
+{
+  "name": "amazon-clone",
+  "version": "2.0.0",
+  "description": "Amazon India storefront clone with BM25F product search and on-device recommendations, in plain HTML/CSS/JS.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "test": "node --test",
+    "eval": "node eval/run-eval.js --json"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Aranya Ghosh",
+  "license": "MIT"
+}

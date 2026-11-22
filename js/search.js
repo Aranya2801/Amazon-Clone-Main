@@ -157,6 +157,7 @@
       (categories || []).forEach(c => { categoryNames[c.id] = c.name; });
 
       this.docs = [];            // per doc: { product, tf: {field: Map}, len: {field: n} }
+      const plain = new Set();   // real words, used for typo/prefix matching
       this.df = new Map();       // term -> number of docs containing it (any field)
       this.avgLen = {};
       this.fields.forEach(f => { this.avgLen[f] = 0; });
@@ -167,11 +168,15 @@
         const seen = new Set();
         for (const f of this.fields) {
           const toks = tokenize(texts[f]);
+          toks.forEach(t => plain.add(t));
           // Index adjacent pairs glued together in the name so that
           // "airmax" finds "Air Max" and "air pods" finds "AirPods".
           if (f === 'name') {
             const n = toks.length;
-            for (let i = 0; i < n - 1; i++) toks.push(stem(toks[i] + toks[i + 1]));
+            for (let i = 0; i < n - 1; i++) {
+              const glued = stem(toks[i] + toks[i + 1]);
+              toks.push(glued);
+            }
           }
           const tf = new Map();
           toks.forEach(t => { tf.set(t, (tf.get(t) || 0) + 1); seen.add(t); });
@@ -184,7 +189,10 @@
       }
       const n = Math.max(1, this.docs.length);
       this.fields.forEach(f => { this.avgLen[f] = this.avgLen[f] / n || 1; });
-      this.vocab = Array.from(this.df.keys());
+      // Glued pairs only exist to catch "airpods" vs "air pods", so they are
+      // left out of typo/prefix matching ("pro tws" -> "protw" was hijacking
+      // the prefix "prot").
+      this.vocab = Array.from(plain);
 
       this.synonyms = new Map();
       if (this.opts.synonyms) {
@@ -229,6 +237,15 @@
         });
       }
 
+      // Prefix matching is for the word still being typed ("sams" ->
+      // "samsung"). A token that is the start of a real word is more likely
+      // unfinished than misspelt, so this runs before typo correction.
+      if (out.length === 0 && this.opts.prefix && isLast && token.length >= 2) {
+        for (const v of this.vocab) {
+          if (v !== token && v.startsWith(token)) out.push({ term: v, w: this.opts.prefixWeight, kind: 'prefix' });
+        }
+      }
+
       // Only reach for typo correction when the word is genuinely unknown -
       // otherwise "sneakers" (a synonym of shoes) gets "corrected" to "speaker".
       if (out.length === 0 && this.opts.fuzzy) {
@@ -245,18 +262,17 @@
           hits.filter(h => h.d === best).slice(0, 3).forEach(h => {
             out.push({ term: h.term, w: h.d === 1 ? 0.8 : 0.6, kind: 'typo' });
             // a corrected word should still pick up its synonyms
-            (this.synonyms.get(h.term) || []).forEach(s => {
-              if (this.df.has(s)) out.push({ term: s, w: 0.8 * this.opts.synonymWeight, kind: 'synonym' });
+            (this.synonyms.get(h.term) || []).forEach(syn => {
+              if (this.df.has(syn)) out.push({ term: syn, w: 0.8 * this.opts.synonymWeight, kind: 'synonym' });
             });
           });
         }
       }
 
-      // Prefix matching is for the word still being typed, or as a last
-      // resort when nothing else matched ("sams" -> "samsung").
-      if (this.opts.prefix && token.length >= 2 && (isLast || out.length === 0)) {
+      // Last resort for earlier words too: "logi mouse"
+      if (out.length === 0 && this.opts.prefix && token.length >= 3) {
         for (const v of this.vocab) {
-          if (v !== token && v.startsWith(token)) out.push({ term: v, w: this.opts.prefixWeight, kind: 'prefix' });
+          if (v.startsWith(token)) out.push({ term: v, w: this.opts.prefixWeight, kind: 'prefix' });
         }
       }
       return out;

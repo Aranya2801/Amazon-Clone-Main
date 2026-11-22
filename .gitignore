@@ -16,3 +16,4 @@ npm-debug.log*
 # Temp files
 *.tmp
 *.bak
+node_modules/

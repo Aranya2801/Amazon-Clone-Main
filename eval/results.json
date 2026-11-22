@@ -1,0 +1,4382 @@
+{
+  "generatedAt": "2026-11-22T15:17:11.412Z",
+  "search": [
+    {
+      "name": "Substring match (original)",
+      "ms": 0.012817891304347826,
+      "ndcg": 0.36693567651701964,
+      "mrr": 0.391304347826087,
+      "s1": 0.391304347826087,
+      "recall": 0.3532608695652174,
+      "noise": 0,
+      "zero": 0.6086956521739131,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 0.4396592698888862,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.25,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            20
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5
+          ]
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BM25F",
+      "ms": 0.057148152173913044,
+      "ndcg": 0.6125361420443861,
+      "mrr": 0.6413043478260869,
+      "s1": 0.6304347826086957,
+      "recall": 0.5978260869565217,
+      "noise": 0.12355072463768114,
+      "zero": 0.34782608695652173,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.7959761332981399,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            13
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 0.9413045508496032,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            18,
+            22
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.3868528072345416,
+          "mrr": 0.5,
+          "s1": 0,
+          "recall": 0.5,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        }
+      ]
+    },
+    {
+      "name": "+ typo correction",
+      "ms": 0.17193921739130436,
+      "ndcg": 0.7200683478800668,
+      "mrr": 0.7717391304347826,
+      "s1": 0.7391304347826086,
+      "recall": 0.6956521739130435,
+      "noise": 0.1597826086956522,
+      "zero": 0.1956521739130435,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.7959761332981399,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0.8401851084845681,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            13,
+            11
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0.2800617028281894,
+          "mrr": 1,
+          "s1": 0,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 1,
+          "zero": 0,
+          "top": [
+            18,
+            22
+          ]
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 0.9413045508496032,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            6
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            18,
+            22
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.3868528072345416,
+          "mrr": 0.5,
+          "s1": 0,
+          "recall": 0.5,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        }
+      ]
+    },
+    {
+      "name": "+ synonyms",
+      "ms": 0.04934204347826087,
+      "ndcg": 0.8758031748439415,
+      "mrr": 0.9021739130434783,
+      "s1": 0.8913043478260869,
+      "recall": 0.8641304347826086,
+      "noise": 0.16702898550724637,
+      "zero": 0.08695652173913043,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.9055866445611575,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            19
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0.9260446319296772,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2,
+            21
+          ]
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            13,
+            11,
+            14
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0.7093593200537353,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            13,
+            14
+          ]
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            19,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 0.9197207891481876,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            18,
+            22
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.3868528072345416,
+          "mrr": 0.5,
+          "s1": 0,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 0,
+          "mrr": 0,
+          "s1": 0,
+          "recall": 0,
+          "noise": 0,
+          "zero": 1,
+          "top": []
+        }
+      ]
+    },
+    {
+      "name": "+ prefix completion",
+      "ms": 0.08398,
+      "ndcg": 0.962759696583072,
+      "mrr": 0.9891304347826086,
+      "s1": 0.9782608695652174,
+      "recall": 0.9510869565217391,
+      "noise": 0.1778985507246377,
+      "zero": 0,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.9055866445611575,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            19
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0.9260446319296772,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2,
+            21
+          ]
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            13,
+            11,
+            14
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0.7093593200537353,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            13,
+            14
+          ]
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            19,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 0.9197207891481876,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            18,
+            22
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.3868528072345416,
+          "mrr": 0.5,
+          "s1": 0,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            14,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "name": "+ price intent",
+      "ms": 0.04805532608695653,
+      "ndcg": 0.9694243399826966,
+      "mrr": 1,
+      "s1": 1,
+      "recall": 0.9510869565217391,
+      "noise": 0.13079710144927534,
+      "zero": 0,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.9055866445611575,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            19
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0.9260446319296772,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2,
+            21
+          ]
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            13,
+            11,
+            14
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0.7093593200537353,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            13,
+            14
+          ]
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            19,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            19
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21
+          ]
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            18
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            14,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "name": "+ coverage factor (full)",
+      "ms": 0.12795932608695654,
+      "ndcg": 0.9694243399826966,
+      "mrr": 1,
+      "s1": 1,
+      "recall": 0.9510869565217391,
+      "noise": 0.13079710144927534,
+      "zero": 0,
+      "perQuery": [
+        {
+          "q": "sony headphones",
+          "type": "exact",
+          "ndcg": 0.9055866445611575,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            5,
+            19
+          ]
+        },
+        {
+          "q": "apple",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            1,
+            4
+          ]
+        },
+        {
+          "q": "samsung galaxy",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "jbl speaker",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            22,
+            18
+          ]
+        },
+        {
+          "q": "lego",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            16
+          ]
+        },
+        {
+          "q": "dyson",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "macbook air",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "q": "instant pot",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "fire tv stick",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "atomic habits",
+          "type": "exact",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            15
+          ]
+        },
+        {
+          "q": "hedphones",
+          "type": "typo",
+          "ndcg": 0.9260446319296772,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3,
+            19
+          ]
+        },
+        {
+          "q": "samsng phone",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2,
+            21
+          ]
+        },
+        {
+          "q": "macbok",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "protien powder",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            14
+          ]
+        },
+        {
+          "q": "nikee shoes",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "vaccum cleaner",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            10
+          ]
+        },
+        {
+          "q": "levis jeens",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            7
+          ]
+        },
+        {
+          "q": "air pod pro",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            1,
+            19
+          ]
+        },
+        {
+          "q": "logitec mouse",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "yoga matt",
+          "type": "typo",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            13,
+            11,
+            14
+          ]
+        },
+        {
+          "q": "earphones",
+          "type": "synonym",
+          "ndcg": 0.7093593200537353,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.75,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "earbuds",
+          "type": "synonym",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0.6666666666666666,
+          "zero": 0,
+          "top": [
+            19,
+            5,
+            3
+          ]
+        },
+        {
+          "q": "sneakers",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            8
+          ]
+        },
+        {
+          "q": "mobile",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "smartphone",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21,
+            2
+          ]
+        },
+        {
+          "q": "laptop",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            4
+          ]
+        },
+        {
+          "q": "television",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            17
+          ]
+        },
+        {
+          "q": "skincare",
+          "type": "synonym",
+          "ndcg": 0.8262346571285599,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            12
+          ]
+        },
+        {
+          "q": "makeup",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            11
+          ]
+        },
+        {
+          "q": "gym",
+          "type": "synonym",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            13,
+            14
+          ]
+        },
+        {
+          "q": "noise cancelling headphones",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3,
+            19,
+            1
+          ]
+        },
+        {
+          "q": "bluetooth speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.3333333333333333,
+          "zero": 0,
+          "top": [
+            22,
+            18,
+            5
+          ]
+        },
+        {
+          "q": "alexa smart speaker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.25,
+          "zero": 0,
+          "top": [
+            18,
+            17,
+            22
+          ]
+        },
+        {
+          "q": "air purifier",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.75,
+          "zero": 0,
+          "top": [
+            20,
+            8,
+            19
+          ]
+        },
+        {
+          "q": "wireless mouse",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            6,
+            3
+          ]
+        },
+        {
+          "q": "pressure cooker",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            9
+          ]
+        },
+        {
+          "q": "slim fit denim",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            7,
+            11
+          ]
+        },
+        {
+          "q": "5g phone with big battery",
+          "type": "descriptive",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.6,
+          "zero": 0,
+          "top": [
+            21,
+            2,
+            3
+          ]
+        },
+        {
+          "q": "headphones under 3000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            19
+          ]
+        },
+        {
+          "q": "phone under 20000",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            21
+          ]
+        },
+        {
+          "q": "speaker below 5k",
+          "type": "price",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            18
+          ]
+        },
+        {
+          "q": "headphones above 20000",
+          "type": "price",
+          "ndcg": 0.6131471927654584,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 0.5,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            3
+          ]
+        },
+        {
+          "q": "sams",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            2
+          ]
+        },
+        {
+          "q": "headp",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            5,
+            3
+          ]
+        },
+        {
+          "q": "logi",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0,
+          "zero": 0,
+          "top": [
+            6
+          ]
+        },
+        {
+          "q": "prot",
+          "type": "prefix",
+          "ndcg": 1,
+          "mrr": 1,
+          "s1": 1,
+          "recall": 1,
+          "noise": 0.5,
+          "zero": 0,
+          "top": [
+            14,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "lambda": 1,
+      "hit": 1,
+      "ild": 0.8134854413658446,
+      "cov": 2.5
+    },
+    {
+      "lambda": 0.85,
+      "hit": 1,
+      "ild": 0.8394986613925774,
+      "cov": 2.8636363636363638
+    },
+    {
+      "lambda": 0.7,
+      "hit": 1,
+      "ild": 0.8737894858161421,
+      "cov": 3.1363636363636362
+    },
+    {
+      "lambda": 0.5,
+      "hit": 1,
+      "ild": 0.9920858883420106,
+      "cov": 4.681818181818182
+    }
+  ]
+}
