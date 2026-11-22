@@ -63,8 +63,9 @@
   // ---------- text processing ----------
 
   function stem(t) {
-    // Only undo plurals. Porter-style stemming made "cooking" == "cooker"
-    // and "running" == "run" which hurt precision on a catalogue this small.
+    // Only undo plurals. A full Porter stemmer would also merge things like
+    // "cooker"/"cooking", which is more likely to hurt than help on product
+    // titles. (Not measured yet - see "Next steps" in the README.)
     if (t.length > 4 && /(ss|x|ch|sh)es$/.test(t)) return t.slice(0, -2);
     if (t.length > 3 && t.endsWith('s') && !/(ss|us|is)$/.test(t)) return t.slice(0, -1);
     return t;
