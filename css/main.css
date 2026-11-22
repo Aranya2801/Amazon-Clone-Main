@@ -1,12 +1,7 @@
-/* ======================================
-   AMAZON CLONE — MAIN CSS
-   Advanced, Production-Grade Styles
-   ====================================== */
+/* Base styles: variables, dark theme, layout, shared components.
+   Fonts are loaded with <link> in each page's <head>. */
 
-/* Google Fonts fallback (embedded in body) */
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap');
-
-/* ── CSS VARIABLES ── */
+/* Css variables */
 :root {
   /* Core Brand Colors */
   --amazon-orange: #FF9900;
@@ -81,7 +76,7 @@
   --amazon-navy-light: #2A3744;
 }
 
-/* ── RESET & BASE ── */
+/* Reset & base */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -126,7 +121,7 @@ button {
   transition: all var(--transition-fast);
 }
 
-/* ── ANNOUNCEMENT BAR ── */
+/* Announcement bar */
 .announcement-bar {
   background: linear-gradient(90deg, #0a3d62, #1a1a2e, #16213e);
   color: white;
@@ -172,7 +167,7 @@ button {
 }
 .announcement-close:hover { background: rgba(255,255,255,0.15); color: white; }
 
-/* ── BUTTONS ── */
+/* Buttons */
 .btn-primary {
   background: linear-gradient(to bottom, #FFD814, #FF9900);
   color: #0F1111;
@@ -214,7 +209,7 @@ button {
 .btn-sm { padding: 5px 12px; font-size: 12px; }
 .btn-lg { padding: 12px 28px; font-size: 16px; }
 
-/* ── STARS ── */
+/* Stars */
 .stars {
   color: var(--star-color);
   font-size: 13px;
@@ -226,7 +221,7 @@ button {
   margin-left: 4px;
 }
 
-/* ── PRICE ── */
+/* Price */
 .price-block { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 .price-current {
   font-size: 18px;
@@ -245,7 +240,7 @@ button {
   font-weight: 700;
 }
 
-/* ── SECTION LAYOUT ── */
+/* Section layout */
 .main-content { padding-top: 8px; }
 
 .section {
@@ -279,7 +274,7 @@ button {
   gap: 16px;
 }
 
-/* ── SIGN IN BANNER ── */
+/* Sign in banner */
 .signin-banner {
   background: linear-gradient(135deg, #232F3E, #37475A);
   color: white;
@@ -293,7 +288,7 @@ button {
 
 .signin-banner p { opacity: 0.9; }
 
-/* ── PRIME BANNER ── */
+/* Prime banner */
 .prime-banner-section {
   padding: 20px;
 }
@@ -363,7 +358,7 @@ button {
 }
 .prime-feature i { font-size: 20px; }
 
-/* ── CATEGORIES GRID ── */
+/* Categories grid */
 .categories-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -421,7 +416,7 @@ button {
   border-radius: var(--border-radius-pill);
 }
 
-/* ── PRODUCTS GRID ── */
+/* Products grid */
 .products-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -568,7 +563,7 @@ button {
   box-shadow: 0 2px 8px rgba(255,153,0,0.35);
 }
 
-/* ── DEALS SLIDER ── */
+/* Deals slider */
 .deals-slider {
   display: flex;
   gap: 14px;
@@ -636,7 +631,7 @@ button {
 }
 #dealsTime { color: #CC0C39; }
 
-/* ── FILTER TABS ── */
+/* Filter tabs */
 .filter-tabs {
   display: flex;
   gap: 8px;
@@ -670,7 +665,7 @@ button {
   cursor: pointer;
 }
 
-/* ── LOAD MORE ── */
+/* Load more */
 .load-more-btn {
   display: block;
   margin: 24px auto 0;
@@ -688,7 +683,7 @@ button {
   color: #000;
 }
 
-/* ── REVIEWS ── */
+/* Reviews */
 .reviews-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -728,7 +723,7 @@ button {
 .review-text { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
 .review-date { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
 
-/* ── TOAST ── */
+/* Toast */
 .toast-container {
   position: fixed;
   bottom: 24px;
@@ -766,7 +761,7 @@ button {
 .toast-icon { font-size: 18px; }
 .toast-dismiss { margin-left: auto; cursor: pointer; opacity: 0.6; }
 
-/* ── FLOATING WISHLIST ── */
+/* Floating wishlist */
 .floating-wishlist {
   position: fixed;
   bottom: 80px;
@@ -803,7 +798,7 @@ button {
   justify-content: center;
 }
 
-/* ── RESPONSIVE ── */
+/* Responsive */
 @media (max-width: 768px) {
   .prime-banner { flex-direction: column; padding: 24px; }
   .prime-banner-right { grid-template-columns: 1fr 1fr; }

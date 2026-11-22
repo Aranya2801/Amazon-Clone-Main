@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Amazon Clone - Shop millions of products with fast delivery" />
-  <title>Amazon — Shop. Save. Smile.</title>
+  <meta name="description" content="Amazon India storefront clone with BM25F product search and on-device recommendations. Vanilla JS, no build step." />
+  <meta name="theme-color" content="#131921" />
+  <title>Amazon Clone | Shop. Save. Smile.</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Ember:wght@400;700&family=Amazon+Ember:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="css/main.css" />
   <link rel="stylesheet" href="css/navbar.css" />
@@ -19,15 +20,16 @@
   <link rel="stylesheet" href="css/animations.css" />
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- ANNOUNCEMENT BANNER -->
-<div class="announcement-bar" id="announcementBar">
+<div class="announcement-bar" id="announcementBar" role="region" aria-label="Announcement">
   <div class="announcement-inner">
     <span class="announcement-icon">⚡</span>
     <span class="announcement-text">LIGHTNING DEAL: Up to 70% off on Electronics — Today Only!</span>
-    <a href="#deals" class="announcement-cta">Shop Now →</a>
+    <a href="#todays-deals" class="announcement-cta">Shop Now →</a>
   </div>
-  <button class="announcement-close" onclick="document.getElementById('announcementBar').remove()">✕</button>
+  <button class="announcement-close" id="announcementClose" aria-label="Dismiss announcement">✕</button>
 </div>
 
 <!-- NAVBAR -->
@@ -55,24 +57,25 @@
     <!-- Search Bar -->
     <div class="nav-search" id="navSearch">
       <div class="search-category-wrapper">
-        <select class="search-category" id="searchCategory">
+        <select class="search-category" id="searchCategory" aria-label="Search in department">
           <option value="all">All</option>
           <option value="electronics">Electronics</option>
-          <option value="fashion">Fashion</option>
-          <option value="books">Books</option>
-          <option value="home">Home & Kitchen</option>
-          <option value="sports">Sports</option>
-          <option value="beauty">Beauty</option>
-          <option value="toys">Toys</option>
-          <option value="grocery">Grocery</option>
           <option value="mobiles">Mobiles</option>
           <option value="computers">Computers</option>
+          <option value="audio">Headphones &amp; Speakers</option>
+          <option value="fashion">Fashion</option>
+          <option value="home">Home &amp; Kitchen</option>
+          <option value="beauty">Beauty</option>
+          <option value="sports">Sports</option>
+          <option value="books">Books</option>
+          <option value="toys">Toys</option>
         </select>
         <i class="fa-solid fa-chevron-down search-cat-arrow"></i>
       </div>
       <div class="search-input-wrapper">
-        <input type="text" id="searchInput" class="search-input" placeholder="Search Amazon.in" autocomplete="off" />
-        <div class="search-suggestions" id="searchSuggestions"></div>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search Amazon.in  (try &quot;hedphones under 3000&quot;)" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="searchSuggestions" aria-autocomplete="list" aria-label="Search products" />
+        <div class="search-suggestions" id="searchSuggestions" role="listbox"></div>
       </div>
       <button class="search-btn" id="searchBtn" aria-label="Search">
         <i class="fa-solid fa-magnifying-glass"></i>
@@ -94,120 +97,115 @@
         <div class="nav-item-main">Accounts &amp; Lists <i class="fa-solid fa-caret-down nav-caret"></i></div>
         <!-- Account Dropdown -->
         <div class="account-dropdown" id="accountDropdown">
-          <div class="account-dropdown-top">
+          <div class="account-dropdown-top" data-auth="guest">
             <button class="btn-primary btn-sm" id="signInBtn">Sign In</button>
             <p class="account-new">New customer? <a href="#" id="createAccountBtn">Start here.</a></p>
+          </div>
+          <div class="account-dropdown-top" data-auth="user" hidden>
+            <p class="account-signed-in">Signed in as <strong id="accountEmail"></strong></p>
+            <button class="btn-secondary btn-sm" id="signOutBtn">Sign Out</button>
           </div>
           <hr/>
           <div class="account-dropdown-lists">
             <ul>
               <li><strong>Your Lists</strong></li>
-              <li><a href="#"><i class="fa-solid fa-heart"></i> Wish List</a></li>
-              <li><a href="#"><i class="fa-solid fa-list"></i> Shopping List</a></li>
-              <li><a href="#"><i class="fa-solid fa-gift"></i> Baby Registry</a></li>
+              <li><a href="#" data-show="wishlist"><i class="fa-solid fa-heart"></i> Wish List</a></li>
+              <li><a href="pages/cart.html#saved"><i class="fa-solid fa-bookmark"></i> Saved for Later</a></li>
             </ul>
             <ul>
               <li><strong>Your Account</strong></li>
-              <li><a href="#"><i class="fa-solid fa-user"></i> Account</a></li>
-              <li><a href="#"><i class="fa-solid fa-box"></i> Orders</a></li>
-              <li><a href="#"><i class="fa-solid fa-star"></i> Recommendations</a></li>
-              <li><a href="#"><i class="fa-solid fa-location-dot"></i> Your Amazon</a></li>
-              <li><a href="#"><i class="fa-solid fa-prime"></i> Prime Membership</a></li>
+              <li><a href="pages/orders.html"><i class="fa-solid fa-box"></i> Your Orders</a></li>
+              <li><a href="#recommended"><i class="fa-solid fa-star"></i> Recommendations</a></li>
+              <li><a href="pages/cart.html"><i class="fa-solid fa-cart-shopping"></i> Your Cart</a></li>
             </ul>
           </div>
         </div>
       </div>
 
       <!-- Returns -->
-      <div class="nav-item nav-returns border-hover">
+      <a href="pages/orders.html" class="nav-item nav-returns border-hover">
         <div class="nav-item-sub">Returns</div>
         <div class="nav-item-main">&amp; Orders</div>
-      </div>
+      </a>
 
       <!-- Dark Mode Toggle -->
-      <button class="nav-dark-toggle border-hover" id="darkModeBtn" title="Toggle dark mode">
+      <button class="nav-dark-toggle border-hover" id="darkModeBtn" title="Toggle dark mode" aria-label="Toggle dark mode">
         <i class="fa-solid fa-moon" id="darkModeIcon"></i>
       </button>
 
       <!-- Cart -->
-      <div class="nav-item nav-cart border-hover" id="cartBtn">
-        <div class="cart-icon-wrapper">
+      <button class="nav-item nav-cart border-hover" id="cartBtn" aria-label="Open cart">
+        <span class="cart-icon-wrapper">
           <i class="fa-solid fa-cart-shopping"></i>
-          <span class="cart-count" id="cartCount">0</span>
-        </div>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </span>
         <span class="nav-item-main">Cart</span>
-      </div>
+      </button>
     </div>
   </div>
 
   <!-- Sub Nav (Panel) -->
   <nav class="navbar-bottom" aria-label="Main navigation">
     <div class="panel-inner">
-      <button class="panel-all" id="allMenuBtn">
+      <button class="panel-all" id="allMenuBtn" aria-label="Open all departments">
         <i class="fa-solid fa-bars"></i> All
       </button>
-      <a href="#" class="panel-link panel-prime">Try Prime</a>
+      <a href="#prime" class="panel-link panel-prime">Try Prime</a>
       <a href="#todays-deals" class="panel-link">Today's Deals</a>
-      <a href="#" class="panel-link">Amazon miniTV</a>
-      <a href="#" class="panel-link">Sell</a>
-      <a href="#" class="panel-link">Mobiles</a>
-      <a href="#" class="panel-link">Customer Service</a>
-      <a href="#" class="panel-link">Electronics</a>
-      <a href="#" class="panel-link">Fashion</a>
-      <a href="#" class="panel-link">New Releases</a>
-      <a href="#" class="panel-link">Gift Cards</a>
-      <a href="#" class="panel-link panel-deal-tag">🔥 Best Sellers</a>
+      <a href="#recommended" class="panel-link">For You</a>
+      <a href="#featured-products" class="panel-link" data-cat="electronics">Electronics</a>
+      <a href="#featured-products" class="panel-link" data-cat="fashion">Fashion</a>
+      <a href="#featured-products" class="panel-link" data-cat="home">Home &amp; Kitchen</a>
+      <a href="#featured-products" class="panel-link" data-cat="beauty">Beauty</a>
+      <a href="#featured-products" class="panel-link" data-cat="books">Books</a>
+      <a href="pages/orders.html" class="panel-link">Your Orders</a>
     </div>
   </nav>
 </header>
 
 <!-- MEGA MENU SIDEBAR -->
 <div class="mega-menu-overlay" id="megaMenuOverlay" hidden></div>
-<div class="mega-menu" id="megaMenu" hidden>
+<div class="mega-menu" id="megaMenu" role="dialog" aria-label="All departments" hidden>
   <div class="mega-menu-header">
     <div class="mega-menu-user">
       <i class="fa-solid fa-circle-user fa-2x"></i>
       <span id="megaMenuUsername">Hello, Sign In</span>
     </div>
-    <button class="mega-menu-close" id="megaMenuClose"><i class="fa-solid fa-xmark"></i></button>
+    <button class="mega-menu-close" id="megaMenuClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
   </div>
   <div class="mega-menu-body">
     <div class="mega-menu-section">
       <h3>Trending</h3>
       <ul>
-        <li><a href="#"><i class="fa-solid fa-fire"></i> Best Sellers</a></li>
-        <li><a href="#"><i class="fa-solid fa-bolt"></i> Today's Deals</a></li>
-        <li><a href="#"><i class="fa-solid fa-star"></i> New Releases</a></li>
-        <li><a href="#"><i class="fa-solid fa-gift"></i> Gift Ideas</a></li>
-      </ul>
-    </div>
-    <div class="mega-menu-section">
-      <h3>Digital Content & Devices</h3>
-      <ul>
-        <li><a href="#"><i class="fa-solid fa-tv"></i> Amazon miniTV</a></li>
-        <li><a href="#"><i class="fa-solid fa-music"></i> Amazon Music</a></li>
-        <li><a href="#"><i class="fa-solid fa-book"></i> Kindle Store</a></li>
-        <li><a href="#"><i class="fa-solid fa-cloud"></i> Amazon Drive</a></li>
+        <li><a href="#todays-deals"><i class="fa-solid fa-bolt"></i> Today's Deals</a></li>
+        <li><a href="#recommended"><i class="fa-solid fa-star"></i> Recommended for You</a></li>
+        <li><a href="#" data-show="wishlist"><i class="fa-solid fa-heart"></i> Your Wish List</a></li>
       </ul>
     </div>
     <div class="mega-menu-section">
       <h3>Shop by Department</h3>
       <ul>
-        <li><a href="#"><i class="fa-solid fa-mobile-screen"></i> Mobiles</a></li>
-        <li><a href="#"><i class="fa-solid fa-laptop"></i> Electronics</a></li>
-        <li><a href="#"><i class="fa-solid fa-shirt"></i> Fashion</a></li>
-        <li><a href="#"><i class="fa-solid fa-house"></i> Home & Kitchen</a></li>
-        <li><a href="#"><i class="fa-solid fa-dumbbell"></i> Sports</a></li>
-        <li><a href="#"><i class="fa-solid fa-baby"></i> Baby</a></li>
-        <li><a href="#"><i class="fa-solid fa-car"></i> Automotive</a></li>
-        <li><a href="#"><i class="fa-solid fa-seedling"></i> Garden</a></li>
+        <li><a href="#" data-cat="electronics"><i class="fa-solid fa-laptop"></i> Electronics</a></li>
+        <li><a href="#" data-cat="fashion"><i class="fa-solid fa-shirt"></i> Fashion</a></li>
+        <li><a href="#" data-cat="home"><i class="fa-solid fa-house"></i> Home &amp; Kitchen</a></li>
+        <li><a href="#" data-cat="beauty"><i class="fa-solid fa-spa"></i> Beauty &amp; Health</a></li>
+        <li><a href="#" data-cat="sports"><i class="fa-solid fa-dumbbell"></i> Sports &amp; Fitness</a></li>
+        <li><a href="#" data-cat="books"><i class="fa-solid fa-book"></i> Books</a></li>
+        <li><a href="#" data-cat="toys"><i class="fa-solid fa-puzzle-piece"></i> Toys &amp; Games</a></li>
+      </ul>
+    </div>
+    <div class="mega-menu-section">
+      <h3>Help &amp; Settings</h3>
+      <ul>
+        <li><a href="pages/orders.html"><i class="fa-solid fa-box"></i> Your Orders</a></li>
+        <li><a href="pages/cart.html"><i class="fa-solid fa-cart-shopping"></i> Your Cart</a></li>
       </ul>
     </div>
   </div>
 </div>
 
 <!-- HERO CAROUSEL -->
-<section class="hero-section" id="heroSection">
+<section class="hero-section" id="heroSection" aria-roledescription="carousel" aria-label="Featured offers">
   <div class="hero-carousel" id="heroCarousel">
     <div class="hero-slide active" style="background: linear-gradient(135deg, #0F2027 0%, #203A43 50%, #2C5364 100%)">
       <div class="hero-content">
@@ -218,12 +216,13 @@
           <div class="countdown-unit"><span class="countdown-num" id="c1h">08</span><span class="countdown-label">hrs</span></div>
           <div class="countdown-sep">:</div>
           <div class="countdown-unit"><span class="countdown-num" id="c1m">24</span><span class="countdown-label">min</span></div>
+          <div class="countdown-sep">:</div>
           <div class="countdown-unit"><span class="countdown-num" id="c1s">00</span><span class="countdown-label">sec</span></div>
         </div>
         <a href="#todays-deals" class="btn-primary hero-btn">Shop Deals Now</a>
       </div>
       <div class="hero-image-area">
-        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&h=400&fit=crop" alt="Electronics Deals" class="hero-img" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&h=400&fit=crop" alt="Electronics Deals" class="hero-img" />
       </div>
     </div>
     <div class="hero-slide" style="background: linear-gradient(135deg, #1a0533 0%, #2d1b69 50%, #11998e 100%)">
@@ -231,7 +230,7 @@
         <div class="hero-badge prime-badge">⭐ Prime Exclusive</div>
         <h1 class="hero-title">Fashion <span class="hero-highlight">Season Sale</span></h1>
         <p class="hero-subtitle">Top brands, trending styles — free delivery on Prime orders</p>
-        <a href="#" class="btn-primary hero-btn">Explore Fashion</a>
+        <a href="#featured-products" class="btn-primary hero-btn" data-cat="fashion">Explore Fashion</a>
       </div>
       <div class="hero-image-area">
         <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=400&fit=crop" alt="Fashion Sale" class="hero-img" loading="lazy" />
@@ -242,7 +241,7 @@
         <div class="hero-badge">🏠 New Arrivals</div>
         <h1 class="hero-title">Transform Your <span class="hero-highlight">Home</span></h1>
         <p class="hero-subtitle">Beautiful furniture, smart appliances, decor & more</p>
-        <a href="#" class="btn-primary hero-btn">Shop Home</a>
+        <a href="#featured-products" class="btn-primary hero-btn" data-cat="home">Shop Home</a>
       </div>
       <div class="hero-image-area">
         <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&h=400&fit=crop" alt="Home Decor" class="hero-img" loading="lazy" />
@@ -252,9 +251,9 @@
   <button class="hero-prev" id="heroPrev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
   <button class="hero-next" id="heroNext" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
   <div class="hero-dots" id="heroDots">
-    <span class="hero-dot active" data-idx="0"></span>
-    <span class="hero-dot" data-idx="1"></span>
-    <span class="hero-dot" data-idx="2"></span>
+    <button class="hero-dot active" data-idx="0" aria-label="Slide 1"></button>
+    <button class="hero-dot" data-idx="1" aria-label="Slide 2"></button>
+    <button class="hero-dot" data-idx="2" aria-label="Slide 3"></button>
   </div>
 </section>
 
@@ -265,7 +264,7 @@
 </div>
 
 <!-- MAIN CONTENT -->
-<main class="main-content">
+<main class="main-content" id="main">
 
   <!-- FEATURED CATEGORIES GRID -->
   <section class="section categories-section">
@@ -280,10 +279,10 @@
   <!-- TODAY'S DEALS -->
   <section class="section deals-section" id="todays-deals">
     <div class="section-header">
-      <h2 class="section-title">⚡ Today's Deals</h2>
+      <h2 class="section-title">Today's Deals</h2>
       <div class="section-meta">
         <span class="deals-timer" id="dealsTimer">Ends in: <strong id="dealsTime">--:--:--</strong></span>
-        <a href="#" class="section-see-all">See all deals →</a>
+        <a href="#featured-products" class="section-see-all" data-cat="electronics">See all deals →</a>
       </div>
     </div>
     <div class="deals-slider" id="dealsSlider">
@@ -294,28 +293,30 @@
   <!-- SEARCH RESULTS (hidden by default) -->
   <section class="section search-results-section" id="searchResultsSection" hidden>
     <div class="section-header">
-      <h2 class="section-title" id="searchResultsTitle">Results for ""</h2>
+      <h2 class="section-title" id="searchResultsTitle" aria-live="polite">Results</h2>
       <div class="search-filters">
-        <select id="sortFilter" class="filter-select">
+        <select id="sortFilter" class="filter-select" aria-label="Sort results">
           <option value="relevance">Sort: Relevance</option>
           <option value="price-asc">Price: Low to High</option>
           <option value="price-desc">Price: High to Low</option>
           <option value="rating">Avg. Customer Review</option>
-          <option value="newest">Newest Arrivals</option>
+          <option value="discount">Biggest Discount</option>
         </select>
+        <button class="btn-link" id="clearSearchBtn">Clear</button>
       </div>
     </div>
+    <div class="search-notes" id="searchNotes" hidden></div>
     <div class="products-grid" id="searchResultsGrid"></div>
   </section>
 
   <!-- PRIME BANNER -->
-  <section class="prime-banner-section">
+  <section class="prime-banner-section" id="prime">
     <div class="prime-banner">
       <div class="prime-banner-left">
         <div class="prime-logo">prime</div>
         <h3>Try Amazon Prime FREE for 30 days</h3>
         <p>Unlimited FREE delivery · Exclusive deals · Prime Video · Ad-free Music</p>
-        <button class="btn-primary prime-cta">Start Your Free Trial</button>
+        <a href="#featured-products" class="btn-primary prime-cta">Browse Prime Deals</a>
       </div>
       <div class="prime-banner-right">
         <div class="prime-feature"><i class="fa-solid fa-truck-fast"></i><span>Free Delivery</span></div>
@@ -329,25 +330,38 @@
   <!-- FEATURED PRODUCTS -->
   <section class="section products-section" id="featured-products">
     <div class="section-header">
-      <h2 class="section-title">🌟 Featured Products</h2>
-      <div class="filter-tabs" id="filterTabs">
-        <button class="filter-tab active" data-cat="all">All</button>
-        <button class="filter-tab" data-cat="electronics">Electronics</button>
-        <button class="filter-tab" data-cat="fashion">Fashion</button>
-        <button class="filter-tab" data-cat="home">Home</button>
-        <button class="filter-tab" data-cat="beauty">Beauty</button>
-        <button class="filter-tab" data-cat="sports">Sports</button>
+      <h2 class="section-title">Featured Products</h2>
+      <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter by department">
+        <button class="filter-tab active" role="tab" data-cat="all">All</button>
+        <button class="filter-tab" role="tab" data-cat="electronics">Electronics</button>
+        <button class="filter-tab" role="tab" data-cat="fashion">Fashion</button>
+        <button class="filter-tab" role="tab" data-cat="home">Home</button>
+        <button class="filter-tab" role="tab" data-cat="beauty">Beauty</button>
+        <button class="filter-tab" role="tab" data-cat="sports">Sports</button>
+        <button class="filter-tab" role="tab" data-cat="books">Books</button>
+        <button class="filter-tab" role="tab" data-cat="toys">Toys</button>
       </div>
     </div>
     <div class="products-grid" id="productsGrid"></div>
     <button class="load-more-btn" id="loadMoreBtn">Load More Products</button>
   </section>
 
+  <!-- RECOMMENDATIONS (js/recommend.js) -->
+  <section class="section recs-section" id="recommended">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="recsTitle">Popular right now</h2>
+        <p class="section-subtitle" id="recsSubtitle"></p>
+      </div>
+    </div>
+    <div class="products-scroll" id="recsGrid"></div>
+  </section>
+
   <!-- RECENTLY VIEWED -->
   <section class="section recently-viewed" id="recentlyViewedSection" hidden>
     <div class="section-header">
-      <h2 class="section-title">Recently Viewed</h2>
-      <a href="#" class="section-see-all">View all →</a>
+      <h2 class="section-title">Your Browsing History</h2>
+      <button class="btn-link" id="clearHistoryBtn">Clear history</button>
     </div>
     <div class="products-scroll" id="recentlyViewedGrid"></div>
   </section>
@@ -366,9 +380,9 @@
 
 <!-- FOOTER -->
 <footer class="footer">
-  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <a class="back-to-top" id="backToTop" href="#">
     <i class="fa-solid fa-arrow-up"></i> Back to top
-  </button>
+  </a>
 
   <div class="footer-links">
     <div class="footer-col">
@@ -434,17 +448,17 @@
       <a href="#">Privacy Notice</a>
       <a href="#">Interest-Based Ads</a>
     </div>
-    <p class="footer-copyright">© 1996-2025, Amazon.com, Inc. or its affiliates. All rights reserved.</p>
-    <p class="footer-made">Built with ❤️ by Aranya</p>
+    <p class="footer-copyright">Educational project, not affiliated with Amazon. Product names and brands belong to their owners.</p>
+    <p class="footer-made">Built by <a href="https://github.com/Aranya2801">Aranya Ghosh</a></p>
   </div>
 </footer>
 
 <!-- CART SIDEBAR -->
 <div class="cart-overlay" id="cartOverlay" hidden></div>
-<div class="cart-sidebar" id="cartSidebar" hidden>
+<div class="cart-sidebar" id="cartSidebar" role="dialog" aria-label="Shopping cart" hidden>
   <div class="cart-sidebar-header">
     <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart (<span id="cartItemCount">0</span>)</h3>
-    <button class="cart-close" id="cartClose"><i class="fa-solid fa-xmark"></i></button>
+    <button class="cart-close" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
   </div>
   <div class="cart-sidebar-body" id="cartBody">
     <div class="cart-empty" id="cartEmpty">
@@ -460,14 +474,15 @@
       <strong class="cart-total-price">₹<span id="cartTotalPrice">0</span></strong>
     </div>
     <button class="btn-primary cart-checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+    <a class="btn-secondary cart-page-link" href="pages/cart.html">Go to Cart (promo codes, save for later)</a>
     <button class="cart-continue-btn" id="cartContinueBtn">← Continue Shopping</button>
   </div>
 </div>
 
 <!-- PRODUCT MODAL -->
 <div class="modal-overlay" id="productModalOverlay" hidden></div>
-<div class="product-modal" id="productModal" role="dialog" aria-modal="true" hidden>
-  <button class="modal-close" id="productModalClose"><i class="fa-solid fa-xmark"></i></button>
+<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle" hidden>
+  <button class="modal-close" id="productModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
   <div class="product-modal-content" id="productModalContent">
     <!-- Filled by JS -->
   </div>
@@ -475,56 +490,59 @@
 
 <!-- AUTH MODAL -->
 <div class="modal-overlay" id="authModalOverlay" hidden></div>
-<div class="auth-modal" id="authModal" role="dialog" aria-modal="true" hidden>
-  <button class="modal-close" id="authModalClose"><i class="fa-solid fa-xmark"></i></button>
+<div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-label="Sign in" hidden>
+  <button class="modal-close" id="authModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
   <div class="auth-modal-content">
     <div class="auth-logo">amazon</div>
-    <div id="loginForm">
+    <p class="auth-error" id="authError" role="alert" hidden></p>
+
+    <form id="loginForm" novalidate>
       <h2>Sign in</h2>
       <div class="form-group">
-        <label for="emailInput">Email or mobile phone number</label>
-        <input type="email" id="emailInput" class="form-input" placeholder="you@example.com" />
+        <label for="emailInput">Email</label>
+        <input type="email" id="emailInput" class="form-input" placeholder="you@example.com" autocomplete="username" />
       </div>
       <div class="form-group">
         <label for="passwordInput">Password</label>
-        <input type="password" id="passwordInput" class="form-input" placeholder="Password" />
-        <button class="password-toggle" type="button" onclick="togglePassword()">Show</button>
+        <input type="password" id="passwordInput" class="form-input" placeholder="Password" autocomplete="current-password" />
+        <button class="password-toggle" id="passwordToggle" type="button">Show</button>
       </div>
-      <button class="btn-primary auth-submit" id="loginSubmit">Sign In</button>
-      <p class="auth-terms">By signing in, you agree to Amazon's <a href="#">Conditions of Use</a> and <a href="#">Privacy Policy</a>.</p>
+      <button type="submit" class="btn-primary auth-submit">Sign In</button>
+      <p class="auth-demo">Demo account: <code>test@amazon.in</code> / <code>test123</code></p>
       <hr class="auth-divider"/>
-      <p class="auth-switch">New to Amazon? <a href="#" id="switchToRegister">Create your Amazon account</a></p>
-    </div>
-    <div id="registerForm" hidden>
+      <p class="auth-switch">New here? <a href="#" id="switchToRegister">Create an account</a></p>
+    </form>
+
+    <form id="registerForm" novalidate hidden>
       <h2>Create Account</h2>
       <div class="form-group">
-        <label>Your name</label>
-        <input type="text" id="regName" class="form-input" placeholder="First and last name" />
+        <label for="regName">Your name</label>
+        <input type="text" id="regName" class="form-input" placeholder="First and last name" autocomplete="name" />
       </div>
       <div class="form-group">
-        <label>Mobile number or email</label>
-        <input type="email" id="regEmail" class="form-input" placeholder="you@example.com" />
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" class="form-input" placeholder="you@example.com" autocomplete="email" />
       </div>
       <div class="form-group">
-        <label>Password</label>
-        <input type="password" id="regPassword" class="form-input" placeholder="At least 6 characters" />
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" class="form-input" placeholder="At least 6 characters" autocomplete="new-password" />
       </div>
       <div class="form-group">
-        <label>Re-enter password</label>
-        <input type="password" id="regPassword2" class="form-input" placeholder="Re-enter password" />
+        <label for="regPassword2">Re-enter password</label>
+        <input type="password" id="regPassword2" class="form-input" placeholder="Re-enter password" autocomplete="new-password" />
       </div>
-      <button class="btn-primary auth-submit" id="registerSubmit">Create your Amazon account</button>
+      <button type="submit" class="btn-primary auth-submit">Create account</button>
       <p class="auth-switch">Already have an account? <a href="#" id="switchToLogin">Sign in</a></p>
-    </div>
+    </form>
   </div>
 </div>
 
 <!-- TOAST NOTIFICATION -->
-<div class="toast-container" id="toastContainer"></div>
+<div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
 <!-- WISHLIST BUTTON FLOATING -->
 <div class="floating-wishlist" id="floatingWishlist" hidden>
-  <button title="View Wishlist">
+  <button title="View Wishlist" aria-label="View wish list" data-show="wishlist">
     <i class="fa-solid fa-heart"></i>
     <span class="wishlist-count" id="wishlistCount">0</span>
   </button>
@@ -532,9 +550,12 @@
 
 <!-- SCRIPTS -->
 <script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/search.js"></script>
+<script src="js/recommend.js"></script>
+<script src="js/ui.js"></script>
 <script src="js/cart.js"></script>
 <script src="js/auth.js"></script>
-<script src="js/ui.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

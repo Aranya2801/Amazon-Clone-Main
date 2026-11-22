@@ -29,8 +29,6 @@
 .product-card:nth-child(5) { animation-delay: 0.25s; }
 .product-card:nth-child(n+6) { animation-delay: 0.3s; }
 
-/* CART SIDEBAR OPEN/CLOSE */
-.cart-sidebar[hidden] { transform: translateX(100%); }
 
 /* RIPPLE */
 .ripple { position: relative; overflow: hidden; }
