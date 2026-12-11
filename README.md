@@ -3,6 +3,9 @@
 [![tests](https://github.com/Aranya2801/Amazon-Clone-Main/actions/workflows/ci.yml/badge.svg)](https://github.com/Aranya2801/Amazon-Clone-Main/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![no build step](https://img.shields.io/badge/build-none-lightgrey)
+[![live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://aranya2801.github.io/Amazon-Clone-Main/)
+
+**Live demo:** https://aranya2801.github.io/Amazon-Clone-Main/
 
 An Amazon India-style storefront in plain HTML, CSS and JavaScript. It started as a UI
 clone. The part I actually care about now is the question underneath it:
@@ -21,6 +24,9 @@ to 0%**, at well under a millisecond per query.
 ---
 
 ## Quick start
+
+The quickest way to try it is the [live demo](https://aranya2801.github.io/Amazon-Clone-Main/).
+To run it locally:
 
 ```bash
 git clone https://github.com/Aranya2801/Amazon-Clone-Main.git
